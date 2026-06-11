@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="E-Portfolio of Aishwarya Holliyavarmath - AIML Student at REVA University. Exploring Machine Learning, Data Analytics, and Python.">
+    <title>Aishwarya Holliyavarmath | AIML Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-nebula">
+    <!-- Background Canvas for Neural Network Animation -->
+    <canvas id="canvas-bg"></canvas>
+
+    <!-- Header & Navigation -->
+    <header class="glass-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Aishwarya<span class="logo-accent">.ai /&gt;</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="mobile-nav-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Theme Customizer Panel -->
+    <div class="theme-customizer glass-card">
+        <button class="customizer-toggle" aria-label="Toggle Customizer">
+            <i data-lucide="settings" class="spin-icon"></i>
+        </button>
+        <div class="customizer-content">
+            <h4>Customize Theme</h4>
+            <div class="theme-options">
+                <button class="theme-btn active" data-theme="nebula" title="Nebula Abyss">
+                    <span class="color-dot dot-nebula"></span> Nebula
+                </button>
+                <button class="theme-btn" data-theme="cyberpunk" title="Cyberpunk Neon">
+                    <span class="color-dot dot-cyberpunk"></span> Cyberpunk
+                </button>
+                <button class="theme-btn" data-theme="aurora" title="Emerald Aurora">
+                    <span class="color-dot dot-aurora"></span> Aurora
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content text-center">
+                <div class="badge glass-card fade-in">
+                    <span class="pulse-dot"></span> Available for Opportunities
+                </div>
+                <h1 class="hero-name fade-in">Aishwarya Holliyavarmath</h1>
+                <div class="typing-container fade-in">
+                    <span class="typing-label">Exploring </span>
+                    <span id="typed-text" class="gradient-text"></span>
+                    <span class="cursor">&nbsp;</span>
+                </div>
+                <p class="hero-subtitle fade-in">
+                    AIML Student at REVA University (2025) passionate about building intelligent models, extracting insights from complex datasets, and mastering Python.
+                </p>
+                <div class="hero-cta-group fade-in">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Get In Touch <i data-lucide="mail"></i>
+                    </a>
+                </div>
+                <div class="social-links fade-in">
+                    <a href="mailto:amholliyavar@gmail.com" class="social-icon" title="Email">
+                        <i data-lucide="mail"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/aishwarya-holliyavarmath-116b76385" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="Profile.pdf" download class="social-icon" title="Download Resume (PDF)">
+                        <i data-lucide="file-text"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about">
+                    <i data-lucide="chevron-down" class="bounce-icon"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section id="about" class="about-section container">
+            <h2 class="section-title text-center">About & Education</h2>
+            <div class="grid grid-2">
+                <div class="about-info glass-card">
+                    <h3>My Journey</h3>
+                    <p>
+                        I am currently pursuing my B.Tech in Artificial Intelligence & Machine Learning at REVA University. My curiosity lies at the intersection of technology and statistical learning, aiming to construct systems that learn, analyze, and make predictions.
+                    </p>
+                    <p>
+                        With a solid foundation in Python programming, I focus on building robust end-to-end Machine Learning pipelines and understanding the underlying mathematical principles of Deep Learning. I'm actively looking for internships and collaborative roles where I can apply my skills to solve real problems.
+                    </p>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i data-lucide="map-pin"></i>
+                            <span>Bengaluru, Karnataka, India</span>
+                        </div>
+                        <div class="info-item">
+                            <i data-lucide="graduation-cap"></i>
+                            <span>REVA University (Class of 2025)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-timeline glass-card">
+                    <h3>Education Timeline</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2021 - 2025 (Expected)</span>
+                                <h4>B.Tech in Artificial Intelligence & Machine Learning</h4>
+                                <p class="timeline-org">REVA University</p>
+                                <p class="timeline-desc">Specialized coursework in Deep Learning, Data Structures, Statistics, and Data Science. Working on hands-on ML frameworks.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2019 - 2021</span>
+                                <h4>Pre-University (Science)</h4>
+                                <p class="timeline-org">Secondary/Pre-University College</p>
+                                <p class="timeline-desc">Focused on Physics, Chemistry, Mathematics, and Computer Science fundamentals.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section container">
+            <h2 class="section-title text-center">Technical Expertise</h2>
+            <div class="skills-wrapper">
+                <div class="skills-category glass-card">
+                    <h3><i data-lucide="code" class="category-icon"></i> Languages & Frameworks</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>SQL</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>C++</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category glass-card">
+                    <h3><i data-lucide="cpu" class="category-icon"></i> AI & Machine Learning</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Scikit-Learn</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>TensorFlow / PyTorch</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>OpenCV</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category glass-card">
+                    <h3><i data-lucide="bar-chart-2" class="category-icon"></i> Data Analytics & Tools</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Pandas & NumPy</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Data Visualization (Matplotlib, Seaborn)</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Git & Jupyter Notebooks</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section container">
+            <h2 class="section-title text-center">Featured Projects</h2>
+            
+            <!-- Filters -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                <button class="filter-btn" data-filter="analytics">Data Analytics</button>
+            </div>
+
+            <!-- Grid -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card" data-category="ml">
+                    <div class="project-header">
+                        <i data-lucide="eye" class="project-icon"></i>
+                        <span class="project-tag">Computer Vision</span>
+                    </div>
+                    <h3>Neural Image Classifier</h3>
+                    <p>A Deep Learning image classification model developed using TensorFlow and OpenCV. Incorporates data augmentation pipelines and achieves 94% validation accuracy on custom target datasets.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>TensorFlow</span>
+                        <span>OpenCV</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/aishwarya-holliyavarmath" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                            GitHub <i data-lucide="github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card" data-category="ml">
+                    <div class="project-header">
+                        <i data-lucide="message-square" class="project-icon"></i>
+                        <span class="project-tag">NLP</span>
+                    </div>
+                    <h3>Sentiment Analysis Pipeline</h3>
+                    <p>Designed and deployed an NLP transformer-based classifier utilizing PyTorch and HuggingFace, predicting customer review sentiments and saving data streams to dynamic visual dashboards.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>PyTorch</span>
+                        <span>HuggingFace</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/aishwarya-holliyavarmath" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                            GitHub <i data-lucide="github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card" data-category="analytics">
+                    <div class="project-header">
+                        <i data-lucide="trending-up" class="project-icon"></i>
+                        <span class="project-tag">Regression</span>
+                    </div>
+                    <h3>Real Estate Valuation Forecast</h3>
+                    <p>Built a structured data regression system to predict housing valuations by preprocessing outliers, evaluating feature correlations, and executing gradient boosting ensemble methods.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Scikit-Learn</span>
+                        <span>Pandas</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/aishwarya-holliyavarmath" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                            GitHub <i data-lucide="github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section container">
+            <h2 class="section-title text-center">Let's Connect</h2>
+            <div class="grid grid-2">
+                <div class="contact-info glass-card">
+                    <h3>Get In Touch</h3>
+                    <p>I am open to discuss internships, career opportunities, research projects, or simply talking about AI, ML, and Python. Feel free to reach out!</p>
+                    
+                    <div class="contact-details">
+                        <a href="mailto:amholliyavar@gmail.com" class="contact-detail-item">
+                            <div class="detail-icon"><i data-lucide="mail"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>amholliyavar@gmail.com</p>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/aishwarya-holliyavarmath-116b76385" target="_blank" rel="noopener noreferrer" class="contact-detail-item">
+                            <div class="detail-icon"><i data-lucide="linkedin"></i></div>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p>Aishwarya Holliyavarmath</p>
+                            </div>
+                        </a>
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Bengaluru, Karnataka, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container glass-card">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="How can I help you?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">
+                            Send Message <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                    
+                    <!-- Form Success Popup / Overlay State -->
+                    <div id="form-success" class="form-success-state hidden">
+                        <div class="success-content">
+                            <div class="success-icon"><i data-lucide="check-circle-2"></i></div>
+                            <h3>Message Sent!</h3>
+                            <p>Thank you for reaching out, Aishwarya will respond as soon as possible.</p>
+                            <button id="success-close-btn" class="btn btn-secondary">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Aishwarya Holliyavarmath. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/aishwarya-holliyavarmath-116b76385" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:amholliyavar@gmail.com">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App JS -->
+    <script src="app.js"></script>
+</body>
+</html>
